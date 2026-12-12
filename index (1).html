@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linux 操作系统理论练习（填空 + 简答）</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 30px 20px 60px;
+            font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+            line-height: 1.8;
+            color: #222;
+            background: #f7f7f8;
+        }
+        h1 {
+            font-size: 26px;
+            margin: 10px 0 6px;
+        }
+        .sub {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 24px;
+        }
+        nav {
+            background: #fff;
+            border: 1px solid #e5e5e7;
+            border-radius: 10px;
+            padding: 12px 18px;
+            margin-bottom: 28px;
+        }
+        nav a {
+            margin-right: 18px;
+            color: #2563eb;
+            text-decoration: none;
+        }
+        h2 {
+            margin-top: 40px;
+            font-size: 20px;
+            border-left: 4px solid #2563eb;
+            padding-left: 12px;
+        }
+        ol {
+            padding-left: 22px;
+        }
+        li {
+            margin: 12px 0;
+        }
+        .ans {
+            background: #fff3cd;
+            border-radius: 4px;
+            padding: 1px 6px;
+            font-weight: 600;
+        }
+        code {
+            font-family: Consolas, "Courier New", monospace;
+            background: #eef1f4;
+            border-radius: 4px;
+            padding: 1px 5px;
+            font-size: 14px;
+        }
+        .answer {
+            background: #fff;
+            border: 1px solid #e5e5e7;
+            border-left: 3px solid #22c55e;
+            border-radius: 8px;
+            padding: 10px 14px;
+            margin-top: 6px;
+            color: #333;
+        }
+        .answer b { color: #16a34a; }
+    </style>
+</head>
+<body>
+
+<h1>Linux 操作系统理论练习</h1>
+<p class="sub">填空题 30 题 · 简答题 15 题 · 答案已整合</p>
+
+<nav>
+    <a href="#fill">一、填空题</a>
+    <a href="#short">二、简答题</a>
+</nav>
+
+<h2 id="fill">一、填空题（共 30 题）</h2>
+<ol>
+    <li>Linux 系统的顶层目录称为 <span class="ans">根目录 /</span>。</li>
+    <li>Linux 内核最初由 <span class="ans">林纳斯·托瓦兹（Linus Torvalds）</span> 开发。</li>
+    <li>CentOS 7 默认的超级管理员账户名是 <span class="ans">root</span>。</li>
+    <li>表示父目录的符号是 <span class="ans">..</span>。</li>
+    <li>Linux 中隐藏文件的文件名以 <span class="ans">.</span> 开头。</li>
+    <li>存放系统配置文件的目录是 <span class="ans">/etc</span>。</li>
+    <li>显示当前工作目录的命令是 <span class="ans">pwd</span>。</li>
+    <li>列出目录内容的命令是 <span class="ans">ls</span>。</li>
+    <li>一次性查看文本文件全部内容的命令是 <span class="ans">cat</span>。</li>
+    <li>在文件内容中搜索匹配行的命令是 <span class="ans">grep</span>。</li>
+    <li>连接两个命令、把前者输出交给后者的符号是 <span class="ans">管道符 |</span>。</li>
+    <li>覆盖重定向符号是 <span class="ans">&gt;</span>，追加重定向符号是 <span class="ans">&gt;&gt;</span>。</li>
+    <li>创建目录的命令是 <span class="ans">mkdir</span>。</li>
+    <li>创建空文件的命令是 <span class="ans">touch</span>。</li>
+    <li>强制递归删除目录及其内容的命令是 <span class="ans">rm -rf</span>。</li>
+    <li>复制文件的命令是 <span class="ans">cp</span>，移动或重命名的命令是 <span class="ans">mv</span>。</li>
+    <li>修改文件权限的命令是 <span class="ans">chmod</span>。</li>
+    <li>权限字符 rwx 用数字表示为 <span class="ans">7</span>。</li>
+    <li>添加系统用户的命令是 <span class="ans">useradd</span>。</li>
+    <li>静态查看进程用 <span class="ans">ps</span> 命令，动态查看用 <span class="ans">top</span> 命令。</li>
+    <li>强制终止进程使用的命令是 <span class="ans">kill -9</span>。</li>
+    <li>测试网络连通性常用的命令是 <span class="ans">ping</span>。</li>
+    <li>SSH 服务默认监听端口是 <span class="ans">22</span>。</li>
+    <li>CentOS 7 网卡配置文件所在目录是 <span class="ans">/etc/sysconfig/network-scripts/</span>。</li>
+    <li>查看本机网卡和 IP 地址的命令是 <span class="ans">ip addr</span>。</li>
+    <li>使用 yum 安装软件包的命令是 <span class="ans">yum install</span>。</li>
+    <li>使用 yum 卸载软件包的命令是 <span class="ans">yum remove</span>。</li>
+    <li>yum 软件源配置文件所在目录是 <span class="ans">/etc/yum.repos.d/</span>。</li>
+    <li>打包并压缩为 tar.gz 文件的命令是 <span class="ans">tar -czvf</span>。</li>
+    <li>解压 tar.gz 文件的命令是 <span class="ans">tar -xzvf</span>。</li>
+</ol>
+
+<h2 id="short">二、简答题（共 15 题）</h2>
+<ol>
+    <li>
+        简述 Linux 操作系统的主要特点。
+        <div class="answer"><b>参考答案：</b>开源免费；多用户多任务；稳定、安全；可移植性强；网络功能强大；良好的命令行与脚本支持。</div>
+    </li>
+    <li>
+        什么是虚拟机？用虚拟机学习 Linux 有哪些好处？
+        <div class="answer"><b>参考答案：</b>虚拟机是在一台物理机上模拟出的独立计算机系统。好处：与宿主机隔离不破坏真实系统；可随时快照与还原；可在同一台机器安装多个系统；方便练习分区、重装等高风险操作。</div>
+    </li>
+    <li>
+        CentOS 7 安装时 /boot、/、swap 分区各有何作用？
+        <div class="answer"><b>参考答案：</b><code>/boot</code> 存放内核与引导文件；<code>/</code> 根分区存放系统与用户数据，是所有目录的起点；<code>swap</code> 作为虚拟内存，物理内存不足时临时交换。</div>
+    </li>
+    <li>
+        Linux 文件系统目录结构有什么特点？
+        <div class="answer"><b>参考答案：</b>采用单根树形结构，一切从根目录 <code>/</code> 开始；一切皆文件，设备、目录也以文件形式组织；目录有明确分工，如 <code>/etc</code> 配置、<code>/home</code> 用户家目录、<code>/var</code> 可变数据。</div>
+    </li>
+    <li>
+        绝对路径与相对路径有何区别？各举一例。
+        <div class="answer"><b>参考答案：</b>绝对路径从根目录 <code>/</code> 开始完整描述位置，如 <code>/home/stu/a.txt</code>；相对路径从当前目录开始描述，如 <code>./a.txt</code>、<code>../test</code>。绝对路径位置唯一，相对路径依赖当前所在目录。</div>
+    </li>
+    <li>
+        简述 chmod 数字权限表示法，以 755 为例说明。
+        <div class="answer"><b>参考答案：</b>把权限分为属主、属组、其他三组，每组用 <code>r=4</code>、<code>w=2</code>、<code>x=1</code> 相加表示。755 即属主 rwx(7)、属组 r-x(5)、其他 r-x(5)，等价于 <code>rwxr-xr-x</code>。</div>
+    </li>
+    <li>
+        常用的文件内容查看命令有哪些？有何区别？
+        <div class="answer"><b>参考答案：</b><code>cat</code> 一次性显示全部；<code>head</code> 默认显示前 10 行；<code>tail</code> 默认显示后 10 行，<code>tail -f</code> 可实时跟踪；<code>more</code>/<code>less</code> 分页显示，适合大文件。</div>
+    </li>
+    <li>
+        管道符 | 的作用是什么？请举例说明。
+        <div class="answer"><b>参考答案：</b>把前一个命令的标准输出作为后一个命令的标准输入，实现命令组合。例如 <code>ps aux | grep ssh</code> 先列出全部进程，再从中筛选含 ssh 的行。</div>
+    </li>
+    <li>
+        &gt; 和 &gt;&gt; 重定向符号有何区别？
+        <div class="answer"><b>参考答案：</b><code>&gt;</code> 为覆盖重定向，把输出写入文件并覆盖原有内容；<code>&gt;&gt;</code> 为追加重定向，把输出追加到文件末尾，保留原有内容。</div>
+    </li>
+    <li>
+        如何添加一个用户并为其设置密码？写出主要命令。
+        <div class="answer"><b>参考答案：</b>使用 <code>useradd 用户名</code> 创建用户（如 <code>useradd stu1</code>），再用 <code>passwd 用户名</code>（如 <code>passwd stu1</code>）设置密码；需要管理员权限时可加 <code>sudo</code>。</div>
+    </li>
+    <li>
+        如何查看系统进程并强制结束某个进程？
+        <div class="answer"><b>参考答案：</b>用 <code>ps aux</code> 或 <code>top</code> 查看进程并找到 PID，再执行 <code>kill -9 PID</code> 强制结束；必要时用 <code>sudo</code> 提权。</div>
+    </li>
+    <li>
+        如何测试网络连通性并查看本机 IP 地址？
+        <div class="answer"><b>参考答案：</b>用 <code>ping 目标地址</code>（如 <code>ping -c 4 8.8.8.8</code>）测试连通性；用 <code>ip addr</code>（或 <code>ip a</code>）查看网卡及 IP 地址信息。</div>
+    </li>
+    <li>
+        简述 CentOS 7 修改网卡配置的主要步骤。
+        <div class="answer"><b>参考答案：</b>编辑 <code>/etc/sysconfig/network-scripts/ifcfg-网卡名</code>，设置 BOOTPROTO、ONBOOT=yes、IPADDR、NETMASK、GATEWAY、DNS 等；保存后执行 <code>systemctl restart network</code> 重启网络服务；最后用 <code>ip addr</code> 与 <code>ping</code> 验证。</div>
+    </li>
+    <li>
+        简述 yum 安装、卸载、更新软件包的命令。
+        <div class="answer"><b>参考答案：</b>安装：<code>yum install 包名</code>（<code>-y</code> 自动确认）；卸载：<code>yum remove 包名</code>；更新：<code>yum update 包名</code> 或全部更新；另可用 <code>yum list</code>、<code>yum info</code> 查询。</div>
+    </li>
+    <li>
+        Linux 中如何用 tar 打包压缩与解压 .tar.gz 文件？
+        <div class="answer"><b>参考答案：</b>打包并 gzip 压缩：<code>tar -czvf 目标.tar.gz 源文件或目录</code>；解压：<code>tar -xzvf 文件.tar.gz</code>，可加 <code>-C</code> 指定解压目录。</div>
+    </li>
+</ol>
+
+</body>
+</html>
